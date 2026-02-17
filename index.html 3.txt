@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My First Web Page</title>
+    <link rel="stylesheet" type="text/css" href="styles.css">
+</head>
+
+<body>
+
+    <h1>Welcome to My Web Page</h1>
+
+    <p>
+        Hello! My name is [Jhon Carlo Reinald A. Lacaba]. I am learning HTML and CSS.
+    </p>
+
+    <p>
+        Visit my favorite website:
+        <a href="https://www.github.com" target="_blank">
+            Click Here
+        </a>
+    </p>
+
+    <img src="https://uploads.onecompiler.io/44dvkpmge/44dvjvg7y/IMG_2660.jpeg" alt="My Photo">
+
+</body>
+</html>
